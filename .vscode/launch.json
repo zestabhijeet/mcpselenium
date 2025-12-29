@@ -1,0 +1,30 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Debug McpSeleniumServer (Interactive)",
+            "request": "launch",
+            "mainClass": "io.github.naveenautomation.mcpselenium.McpSeleniumServer",
+            "projectName": "selenium-mcp",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Debug AdvancedMcpClient (GUI)",
+            "request": "launch",
+            "mainClass": "io.github.naveenautomation.mcpselenium.AdvancedMcpClient",
+            "projectName": "selenium-mcp",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Attach to Remote Server (Port 5005)",
+            "request": "attach",
+            "hostName": "localhost",
+            "port": 5005
+        }
+    ]
+}

@@ -1,0 +1,30 @@
+# Test commands to send to the MCP Selenium Server
+# Copy and paste these JSON commands when debugging the server
+
+# 1. Start Chrome browser (this will trigger the start_browser method)
+{"type":"tool_call","tool_call_id":"call-1","name":"start_browser","params":{"browser":"chrome","options":{"headless":false}}}
+
+# 2. Navigate to a URL
+{"type":"tool_call","tool_call_id":"call-2","name":"navigate","params":{"url":"https://www.google.com"}}
+
+# 3. Take a screenshot
+{"type":"tool_call","tool_call_id":"call-3","name":"take_screenshot","params":{"outputPath":"test_screenshot.png"}}
+
+# 4. Generate XPath - using "attributes" strategy (recommended)
+{"type":"tool_call","tool_call_id":"call-4","name":"generate_xpath","params":{"scope":"page","strategy":"attributes"}}
+
+# 5. Generate XPath - using "id" strategy
+{"type":"tool_call","tool_call_id":"call-5","name":"generate_xpath","params":{"scope":"page","strategy":"id"}}
+
+# 6. Generate XPath - using "class" strategy
+{"type":"tool_call","tool_call_id":"call-6","name":"generate_xpath","params":{"scope":"page","strategy":"class"}}
+
+# 7. Generate XPath - using "index" strategy
+{"type":"tool_call","tool_call_id":"call-7","name":"generate_xpath","params":{"scope":"page","strategy":"index"}}
+
+# 8. Generate XPath - using "full" strategy (absolute XPath)
+{"type":"tool_call","tool_call_id":"call-8","name":"generate_xpath","params":{"scope":"page","strategy":"full"}}
+
+# 9. Close the browser session
+{"type":"tool_call","tool_call_id":"call-9","name":"close_session","params":{}}
+
